@@ -1,0 +1,140 @@
+/* Fuente base */
+body {
+    font-family: 'Quicksand', sans-serif;
+    background-color: #f8f8f8; /* Fondo gris claro */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center; /* Centrado horizontal */
+    align-items: center; /* Centrado vertical */
+    height: 100vh;
+    color: #333;
+}
+
+/* Contenedor principal */
+.container {
+    width: 100%;
+    max-width: 600px;
+    padding: 40px;
+    background-color: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column; /* Disposición en columna */
+    align-items: center; /* Centrado horizontal */
+}
+
+/* Títulos */
+h2, h3 {
+    color: #3d5a80; /* Azul cálido */
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+/* Entrada de tarea */
+.input-group {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+/* Estilo del input */
+input[type="text"] {
+    width: 80%;
+    max-width: 400px;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: 2px solid #3d5a80; /* Azul cálido */
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+input[type="text"]:focus {
+    border-color: #2f4866; /* Azul más oscuro al enfocar */
+}
+
+/* Botón para agregar tarea */
+button {
+    width: 80%;
+    max-width: 400px;
+    padding: 12px;
+    background-color: #3d5a80; /* Azul cálido */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #2f4866; /* Azul más oscuro */
+}
+
+/* Mensaje de error */
+.error {
+    color: #e63946; /* Rojo */
+    margin-bottom: 20px;
+}
+
+/* Lista de tareas */
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+    width: 100%;
+}
+
+/* Cada tarea en la lista */
+li {
+    background-color: #fef6f4; /* Fondo claro */
+    padding: 12px;
+    border: 1px solid #f2d8d2;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between; /* Los botones a la derecha */
+    align-items: center;
+    width: 80%;
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Tarea completada */
+.completed {
+    background-color: #dbeafe;
+    text-decoration: line-through;
+}
+
+/* Botones dentro de las tareas (naranja) */
+button.task-btn {
+    padding: 6px 12px;
+    font-size: 0.9rem;
+    margin-left: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    background-color: #e07a5f; /* Naranja/terracota */
+    color: white;
+    border: none;
+    transition: background-color 0.3s ease;
+}
+
+button.task-btn:hover {
+    background-color: #cf6f3d; /* Naranja más oscuro */
+}
+
+/* Arreglar el problema de marcar tareas como completadas */
+button.mark-completed {
+    background-color: #e07a5f; /* Naranja/terracota */
+}
+
+button.mark-completed:hover {
+    background-color: #cf6f3d; /* Naranja más oscuro */
+}
+
